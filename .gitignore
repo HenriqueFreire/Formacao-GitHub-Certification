@@ -1,0 +1,4 @@
+*.vtt
+*.srt
+*.log
+node_modules/
